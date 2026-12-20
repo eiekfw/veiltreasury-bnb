@@ -3,6 +3,10 @@
 **Confidential Enterprise Payroll & Sealed-Bid OTC Dark Pool on BNB Smart Chain**  
 *Built for the BNB Chain Privacy Hackathon (Dec 2026 – Jan 2027) — Zama Track ($10,000)*
 
+- **Live Web App (Vercel)**: https://veiltreasury-bnb.vercel.app
+- **Public GitHub Repository**: https://github.com/eiekfw/veiltreasury-bnb
+- **BSC Testnet Contracts (Chain ID `97`)**: [`ConfidentialPayroll`](https://testnet.bscscan.com/address/0xAD1cE57C97b3291b4241f1bF687146e2c7901C8d) · [`ConfidentialDarkPool`](https://testnet.bscscan.com/address/0x13FcD24bdcD8aFA4039385E370Df8bFFc28eBF9F)
+
 VeilTreasury enables Web3 organizations, DAOs, and institutional desks on BNB Smart Chain to rebalance treasury assets and run recurring payroll **without exposing salaries, reserve balances, OTC block sizes, or limit prices** on public block explorers.
 
 Powered natively by **Zama FHEVM (`@fhevm/solidity` + `ZamaBscConfig`)**, **OpenZeppelin Confidential Tokens (`ERC-7984`)**, and the unified **`@zama-fhe/sdk`** targeting **BNB Smart Chain Testnet (Chain ID `97`)**.

@@ -38,7 +38,7 @@
 > - Sealed-Bid OTC Dark Pool — homomorphic order crossing (`FHE.ge`), midpoint clearing (`(buy+sell) >> 1`), and atomic `cUSDC` settlement
 >
 > Try the live 4-perspective ACL X-Ray demo (Public BscScan vs CFO vs Employee vs Auditor):
-> [LIVE_APP_URL]
+> https://veiltreasury-bnb.vercel.app
 > GitHub: https://github.com/eiekfw/veiltreasury-bnb
 >
 > @BNBCHAIN @zama_fhe @HackQuest_ #BNBChain #FHE #ERC7984 #Web3Privacy
@@ -49,5 +49,5 @@
 - [x] Fund a BSC Testnet deployer wallet with tBNB (`0x00444b8b27873Ff0899F0C71D073Bc0162C5283D`).
 - [x] Deployed `ConfidentialPayroll` (`0xAD1cE57C97b3291b4241f1bF687146e2c7901C8d`) and `ConfidentialDarkPool` (`0x13FcD24bdcD8aFA4039385E370Df8bFFc28eBF9F`) on BSC Testnet targeting official Zama `cUSDCMock` (`0xbD875FBC6048461f703691793049Da082CeF9e78`).
 - [x] Push repository to a public GitHub repo (`https://github.com/eiekfw/veiltreasury-bnb`).
-- [ ] Deploy `web/` to Vercel (set `Root Directory` = `web`).
+- [x] Deploy `web/` to Vercel (`https://veiltreasury-bnb.vercel.app`, public access enabled).
 - [ ] Record 2-minute demo video, post on X, and submit on HackQuest before `2027-01-16 07:59 GMT+8`.
