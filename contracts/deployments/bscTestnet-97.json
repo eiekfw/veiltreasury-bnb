@@ -1,0 +1,17 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "deployer": "0x00444b8b27873Ff0899F0C71D073Bc0162C5283D",
+  "deployedAt": "2026-12-20T16:43:07.297Z",
+  "zamaProtocolId": 10001,
+  "contracts": {
+    "cUSDC": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "underlyingUSDC": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC",
+    "ConfidentialPayroll": "0xAD1cE57C97b3291b4241f1bF687146e2c7901C8d",
+    "ConfidentialDarkPool": "0x13FcD24bdcD8aFA4039385E370Df8bFFc28eBF9F"
+  },
+  "transactions": {
+    "ConfidentialPayroll": "0x1a7ff0331a517d0b1ebac6624e4840f0f6c97785bfcb32e0a609949c584a24e0",
+    "ConfidentialDarkPool": "0x5a16acb7a585537a98b4dcb0e81560f5fed87f4b7ef2d9bedbe3c5d3b0b35954"
+  }
+}
