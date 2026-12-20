@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:10,270
+Meet VeilTreasury: confidential enterprise payroll & sealed-bid OTC dark pool on BNB Chain with Zama FHEVM + ERC-7984.
+
+2
+00:00:10,870 --> 00:00:22,010
+Left: authorized CFO ledger · Right: Public BscScan sees only raw encrypted euint64 ciphertexts.
+
+3
+00:00:22,610 --> 00:00:34,150
+Public BscScan sees redacted bars · Employee Alice decrypts only her own $9,200 salary while peers stay sealed.
+
+4
+00:00:34,750 --> 00:00:44,160
+External Auditor cannot read individual pay, yet verifies aggregate Run #0 spend ($36,900) & solvency via Zama ACL.
+
+5
+00:00:44,760 --> 00:01:00,820
+FHE.add + FHE.ge + branchless FHE.select pays via ERC-7984 — one click grants selective auditor ACL to Run #1.
+
+6
+00:01:01,420 --> 00:01:14,040
+Homomorphic matching clears 25 units at the $625.00 midpoint ($15,625 notional) via (Buy+Sell)>>1 — zero MEV leak.
+
+7
+00:01:14,640 --> 00:01:28,150
+Shield USDCMock into ERC-7984 cUSDC & inspect live BSC Testnet (Chain 97 · Protocol 10001) contracts on BscScan.
+
+8
+00:01:28,750 --> 00:01:37,850
+Live at veiltreasury-bnb.vercel.app · Open-source on GitHub (eiekfw/veiltreasury-bnb).

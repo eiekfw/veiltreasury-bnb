@@ -3,7 +3,10 @@
 **Confidential Enterprise Payroll & Sealed-Bid OTC Dark Pool on BNB Smart Chain**  
 *Built for the BNB Chain Privacy Hackathon (Dec 2026 – Jan 2027) — Zama Track ($10,000)*
 
+![VeilTreasury — Confidential Payroll & Sealed-Bid OTC Dark Pool](./demo/veiltreasury-cover.png)
+
 - **Live Web App (Vercel)**: https://veiltreasury-bnb.vercel.app
+- **Demo Video & Launch Post (X)**: https://x.com/eason930924/status/2134700807895617729
 - **Public GitHub Repository**: https://github.com/eiekfw/veiltreasury-bnb
 - **BSC Testnet Contracts (Chain ID `97`)**: [`ConfidentialPayroll`](https://testnet.bscscan.com/address/0xAD1cE57C97b3291b4241f1bF687146e2c7901C8d) · [`ConfidentialDarkPool`](https://testnet.bscscan.com/address/0x13FcD24bdcD8aFA4039385E370Df8bFFc28eBF9F)
 
@@ -88,17 +91,18 @@ flowchart LR
 │   │   ├── ConfidentialPayroll.sol
 │   │   ├── ConfidentialDarkPool.sol
 │   │   └── ConfidentialUSDC.sol
-│   ├── test/
-│   │   ├── ConfidentialPayroll.test.ts
-│   │   └── ConfidentialDarkPool.test.ts
-│   └── scripts/
-│       ├── deploy.ts            # Auto-wires Zama cUSDCMock on BSC Testnet (97)
-│       └── export-abi.ts        # Exports typed ABIs to web/src/lib/contracts/abis.ts
-└── web/                         # Next.js 15 App Router + Tailwind v4 + wagmi/viem + @zama-fhe/sdk
-    └── src/
-        ├── app/
-        ├── components/          # Treasury, Payroll, DarkPool, 4-Role X-Ray Switcher, FHE Trace
-        └── lib/                 # @zama-fhe/sdk BSC Testnet client, wagmi config, ABIs
+│   ├── deployments/             # Verified BSC Testnet (Chain ID 97) deployment manifest
+│   ├── scripts/                 # BSC Testnet deployer & typed ABI exporter
+│   └── test/                    # Local FHEVM mock test suite (4/4 passing)
+├── web/                         # Next.js 15 App Router + Tailwind v4 + wagmi/viem + @zama-fhe/sdk
+│   └── src/
+│       ├── app/
+│       ├── components/          # Swiss Security-Print Ledger, Redaction Bars, Obsidian BscScan X-Ray
+│       └── lib/                 # @zama-fhe/sdk BSC Testnet client, wagmi config, ABIs
+├── demo/                        # 1080p keynote cover image, SRT subtitles & local MP4 export
+├── docs/                        # Hackathon brief & submission kit
+├── LICENSE                      # MIT License
+└── README.md
 ```
 
 ---

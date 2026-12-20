@@ -16,10 +16,14 @@ contracts/cache/
 contracts/typechain-types/
 contracts/fhevmTemp/
 
-# Next.js build output
+# Next.js build output & TypeScript cache
 web/.next/
 web/out/
 web/build/
+*.tsbuildinfo
+
+# Large local video exports (cover PNG & SRT subtitles stay tracked)
+demo/*.mp4
 
 # Misc
 .DS_Store

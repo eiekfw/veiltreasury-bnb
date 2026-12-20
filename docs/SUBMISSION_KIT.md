@@ -50,4 +50,6 @@
 - [x] Deployed `ConfidentialPayroll` (`0xAD1cE57C97b3291b4241f1bF687146e2c7901C8d`) and `ConfidentialDarkPool` (`0x13FcD24bdcD8aFA4039385E370Df8bFFc28eBF9F`) on BSC Testnet targeting official Zama `cUSDCMock` (`0xbD875FBC6048461f703691793049Da082CeF9e78`).
 - [x] Push repository to a public GitHub repo (`https://github.com/eiekfw/veiltreasury-bnb`).
 - [x] Deploy `web/` to Vercel (`https://veiltreasury-bnb.vercel.app`, public access enabled).
-- [ ] Record 2-minute demo video, post on X, and submit on HackQuest before `2027-01-16 07:59 GMT+8`.
+- [x] Record 1080p narrated + subtitled demo video (`demo/veiltreasury-demo-1080p.mp4`) & standalone cover (`demo/veiltreasury-cover.png`).
+- [x] Post on X (`https://x.com/eason930924/status/2134700807895617729`).
+- [ ] Submit on HackQuest before `2027-01-16 07:59 GMT+8`.
